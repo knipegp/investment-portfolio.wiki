@@ -3,6 +3,7 @@
 - Awesome list: [link](https://github.com/georgezouq/awesome-ai-in-finance)
 - PyPortfolioOpt: [link](https://pyportfolioopt.readthedocs.io/en/latest/)
 - Stock prediction AI notebook: [link](https://github.com/borisbanushev/stockpredictionai)
+- Stock prediction notebook featuring LSTM+ARIMA+MCMC as ensemble: (https://www.kaggle.com/code/equinxx/stock-prediction-using-3-methods-lstm-arima-mcmc)
 
 ## Ideas
 
